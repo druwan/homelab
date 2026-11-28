@@ -33,49 +33,51 @@ spec:
   #       name: linkwarden-db-credentials
 
   # Upgrade Major version
+  # bootstrap:
+  #   initdb:
+  #     import:
+  #       type: monolith
+  #       databases:
+  #         - linkwarden
+  #       roles:
+  #         - linkwarden
+  #       source:
+  #         externalCluster: linkwarden-db-v1
+  #
+  # externalClusters:
+  #   - name: linkwarden-db-v1
+  #     connectionParameters:
+  #       host: linkwarden-db-v1-rw.linkwarden.svc.cluster.local
+  #       user: postgres
+  #       dbname: postgres
+  #       sslmode: prefer
+  #     password:
+  #       name: linkwarden-db-superuser
+  #       key: password
+
+  # DISASTER RECOVERY: Once a backup exists, replace the initdb with the block below
   bootstrap:
-    initdb:
-      import:
-        type: monolith
-        databases:
-          - linkwarden
-        roles:
-          - linkwarden
-        source:
-          externalCluster: linkwarden-db-v1
+    recovery:
+      source: linkwarden-db-hexabyte
+      database: linkwarden
+      owner: linkwarden
+      secret:
+        name: linkwarden-db-credentials
 
   externalClusters:
-    - name: linkwarden-db-v1
-      connectionParameters:
-        host: linkwarden-db-v1-rw.linkwarden.svc.cluster.local
-        user: postgres
-        dbname: postgres
-        sslmode: prefer
-      password:
-        name: linkwarden-db-superuser
-        key: password
-
-  # # DISASTER RECOVERY: Once a backup exists, replace the initdb with the block below
-  # bootstrap:
-  #   recovery:
-  #     source: linkwarden-db-hexabyte
-  #     database: linkwarden
-  #     owner: linkwarden
-  #     secret:
-  #       name: linkwarden-db-credentials
-  # externalClusters:
-  #   - name: linkwarden-db-hexabyte
-  #     plugin:
-  #       name: barman-cloud.cloudnative-pg.io
-  #       parameters:
-  #         barmanObjectName: linkwarden-db-backup-hexabyte
-  #         serverName: linkwarden-db
+    - name: linkwarden-db-hexabyte
+      plugin:
+        name: barman-cloud.cloudnative-pg.io
+        parameters:
+          barmanObjectName: linkwarden-db-backup-hexabyte
+          serverName: linkwarden-db-v2
 
   plugins:
     - name: barman-cloud.cloudnative-pg.io
       isWALArchiver: true
       parameters:
         barmanObjectName: linkwarden-db-backup-hexabyte
+        serverName: linkwarden-db-v3
 
   managed:
     services:
