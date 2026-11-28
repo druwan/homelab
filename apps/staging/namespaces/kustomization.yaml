@@ -10,7 +10,7 @@ resources:
   - immich.yaml
   - kaneo.yaml
   - life.yaml
-  # - linkwarden.yaml
+  - linkwarden.yaml
   - longhorn-system.yaml
   - mealie.yaml
   - media.yaml
