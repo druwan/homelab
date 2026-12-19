@@ -19,7 +19,7 @@ spec:
         supplementalGroups: [3100]
       containers:
         - name: sabnzbd
-          image: linuxserver/sabnzbd:5.2.0@sha256:e7b8479f7f3f8628292c9986e1109be35be2d4fd4c7b43835fb79bb9452eaf56
+          image: linuxserver/sabnzbd:5.2.0@sha256:21977cca8cc4a4ff31b0c0ae1469bc31d2c3b4265f9a9ad74186e40c8efde850
           ports:
             - containerPort: 8080
           securityContext:
