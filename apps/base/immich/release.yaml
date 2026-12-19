@@ -33,7 +33,7 @@ spec:
               - name: DB_HOSTNAME
                 value: immich-db-v2-rw.immich.svc.cluster.local
               - name: DB_PORT
-                value: 5432
+                value: "5432"
               - name: DB_USERNAME
                 value: immich
               - name: DB_PASSWORD
@@ -81,6 +81,11 @@ spec:
           enabled: false
     server:
       enabled: true
+      persistence:
+        cache:
+          enabled: true
+          type: persistentVolumeClaim
+          existingClaim: immich-server-cache-pvc-v2
       ingress:
         main:
           enabled: true
