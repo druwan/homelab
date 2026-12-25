@@ -101,6 +101,7 @@
     "apps/*/tududi/*",
     "apps/*/twenty/*",
     "apps/*/wallos/*",
-    "apps/*/wiki-js/*"
+    "apps/*/wiki-js/*",
+    "monitoring/controllers/*/kube-prometheus-stack/*"
   ]
 }
