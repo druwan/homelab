@@ -10,6 +10,7 @@ data:
     listener 9001
     protocol websockets
     allow_anonymous true
-    persistence false
+    persistence true
+    persistence_location /mosquitto/data
+    autosave_interval 60
     log_dest stdout
-
