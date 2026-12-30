@@ -37,4 +37,4 @@ spec:
             name: mosquitto-config
         - name: data
           persistentVolumeClaim:
-            name: mosquitto-config-pvc-v1
+            claimName: mosquitto-config-pvc-v1
