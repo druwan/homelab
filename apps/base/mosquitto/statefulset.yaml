@@ -16,6 +16,7 @@ spec:
       securityContext:
         runAsUser: 1000
         runAsGroup: 1000
+        fsGroup: 1000
       containers:
         - name: mosquitto
           image: eclipse-mosquitto:2.0.23
@@ -31,4 +32,7 @@ spec:
       volumes:
         - name: config
           configMap:
+            name: mosquitto-config
+        - name: data
+          persistentVolumeClaim:
             name: mosquitto-config-pvc-v1
