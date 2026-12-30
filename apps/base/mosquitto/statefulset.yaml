@@ -31,4 +31,4 @@ spec:
       volumes:
         - name: config
           configMap:
-            name: mosquitto-config
+            name: mosquitto-config-pvc-v1
