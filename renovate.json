@@ -21,21 +21,6 @@
       "/\\.ya?ml$/"
     ]
   },
-  "customManagers": [
-    {
-      "description": "Track silo-server build",
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/\\.ya?ml$/"
-      ],
-      "matchStrings": [
-        "image: ghcr\\.io/silo-server/silo-server:(?<currentValue>build-\\d+)"
-      ],
-      "depNameTemplate": "ghcr.io/silo-server/silo-server",
-      "datasourceTemplate": "docker",
-      "versioningTemplate": "regex:^build-(?<major>\\d+)$"
-    }
-  ],
   "packageRules": [
     {
       "description": "Immich versions from GitHub (ghcr too large)",
@@ -72,16 +57,6 @@
         "* * * * 0"
       ]
     },
-    {
-      "description": "Ignore silo-server",
-      "matchManagers": [
-        "kubernetes"
-      ],
-      "matchPackageNames": [
-        "ghcr.io/silo-server/silo-server"
-      ],
-      "enabled": false
-    }
   ],
   "ignorePaths": [
     "apps/*/actualbudget/*",
