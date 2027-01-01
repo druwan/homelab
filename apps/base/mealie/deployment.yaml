@@ -16,6 +16,8 @@ spec:
         app: mealie
         role: app
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: lemon
       securityContext:
         fsGroup: 911
         runAsUser: 911

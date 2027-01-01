@@ -14,6 +14,8 @@ spec:
       labels:
         app: bazarr
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: lemon
       securityContext:
         fsGroup: 3100
         supplementalGroups: [3100]

@@ -20,7 +20,7 @@ spec:
         role: app
     spec:
       nodeSelector:
-        kubernetes.io/hostname: satsumas
+        kubernetes.io/hostname: lemon
       tolerations:
         - key: "intermittent"
           operator: "Equal"
