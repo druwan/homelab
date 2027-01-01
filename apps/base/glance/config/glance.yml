@@ -129,9 +129,9 @@ pages:
               # - title: Dispatcharr
               #   url: https://dispatcharr.christophervestman.com
               #   icon: sh:dispatcharr
-              - title: FlareSolverr
-                url: https://flaresolverr.christophervestman.com
-                icon: sh:flaresolverr
+              # - title: FlareSolverr
+              #   url: https://flaresolverr.christophervestman.com
+              #   icon: sh:flaresolverr
               # - title: Garage
               #   url: https://garage.christophervestman.com
               #   icon: sh:garage
@@ -153,10 +153,10 @@ pages:
               - title: Profilarr
                 url: https://profilarr.christophervestman.com
                 icon: sh:profilarr
-              - title: Prowlarr
-                url: https://prowlarr.christophervestman.com
-                check-url: http://prowlarr.media.svc.cluster.local:9696/ping
-                icon: sh:prowlarr-radarr
+              # - title: Prowlarr
+              #   url: https://prowlarr.christophervestman.com
+              #   check-url: http://prowlarr.media.svc.cluster.local:9696/ping
+              #   icon: sh:prowlarr-radarr
               # - title: qBittorrent
               #   url: https://qbittorrent.christophervestman.com
               #   icon: sh:qbittorrent

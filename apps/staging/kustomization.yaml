@@ -12,7 +12,7 @@ resources:
   - discord-bot
   # - dispatcharr
   # - firefly
-  - flaresolverr
+  # - flaresolverr
   # - garage
   - glance
   - health-api
@@ -29,7 +29,7 @@ resources:
   - paperless-ngx
   # - pgadmin
   - profilarr
-  - prowlarr
+  # - prowlarr
   # - qbittorrent
   - radarr
   # - rustfs
