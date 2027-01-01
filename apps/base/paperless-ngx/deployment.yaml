@@ -47,10 +47,6 @@ spec:
       tolerations:
         - key: "dedicated"
           operator: "Equal"
-          value: "paperless"
-          effect: "NoSchedule"
-        - key: "dedicated"
-          operator: "Equal"
           value: "pi"
           effect: "NoSchedule"
       securityContext:
@@ -92,10 +88,6 @@ spec:
       tolerations:
         - key: "dedicated"
           operator: "Equal"
-          value: "paperless"
-          effect: "NoSchedule"
-        - key: "dedicated"
-          operator: "Equal"
           value: "pi"
           effect: "NoSchedule"
 
@@ -133,10 +125,6 @@ spec:
       nodeSelector:
         kubernetes.io/hostname: lemon
       tolerations:
-        - key: "dedicated"
-          operator: "Equal"
-          value: "paperless"
-          effect: "NoSchedule"
         - key: "dedicated"
           operator: "Equal"
           value: "pi"
