@@ -22,6 +22,7 @@ spec:
       defaultReplicaCount: 1
       replicaSoftAntiAffinity: true
       storageMinimalAvailablePercentage: 15
+      createDefaultDiskLabeledNodes: true
     persistence:
       defaultClass: true
       defaultClassReplicaCount: 1
