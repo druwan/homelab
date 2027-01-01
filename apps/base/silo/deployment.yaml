@@ -87,7 +87,7 @@ spec:
         supplementalGroups: [3100, 989, 1000]
       containers:
         - name: silo
-          image: ghcr.io/silo-server/silo-server:0.24.2
+          image: ghcr.io/silo-server/silo-server:0.24.3
           securityContext:
             privileged: true
           env:
