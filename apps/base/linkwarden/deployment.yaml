@@ -22,9 +22,9 @@ spec:
       nodeSelector:
         kubernetes.io/hostname: lemon
       tolerations:
-        - key: "intermittent"
+        - key: "dedicated"
           operator: "Equal"
-          value: "true"
+          value: "pi"
           effect: "NoSchedule"
       affinity:
         nodeAffinity:

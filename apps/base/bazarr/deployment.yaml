@@ -16,6 +16,11 @@ spec:
     spec:
       nodeSelector:
         kubernetes.io/hostname: lemon
+      tolerations:
+        - key: "dedicated"
+          operator: "Equal"
+          value: "pi"
+          effect: "NoSchedule"
       securityContext:
         fsGroup: 3100
         supplementalGroups: [3100]
