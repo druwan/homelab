@@ -19,7 +19,7 @@ spec:
         supplementalGroups: [3100]
       containers:
         - name: sure
-          image: ghcr.io/we-promise/sure:0.7.7@sha256:028986bfc868cd3d3ba58a82b85aa741700ecf7d3a1da29e2592f3278c533913
+          image: ghcr.io/we-promise/sure:0.7.8@sha256:484791fa7d923979eeb058e67ff00a8b5a294f8b543ff12f7570b358dd700fe5
           ports:
             - containerPort: 3000
           securityContext:
@@ -98,7 +98,7 @@ spec:
         supplementalGroups: [3100]
       containers:
         - name: sure-worker
-          image: ghcr.io/we-promise/sure:0.7.7@sha256:028986bfc868cd3d3ba58a82b85aa741700ecf7d3a1da29e2592f3278c533913
+          image: ghcr.io/we-promise/sure:0.7.8@sha256:484791fa7d923979eeb058e67ff00a8b5a294f8b543ff12f7570b358dd700fe5
           command: ["bundle", "exec", "sidekiq"]
           env:
             - name: RAILS_ENV
