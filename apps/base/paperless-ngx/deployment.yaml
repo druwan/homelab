@@ -49,6 +49,10 @@ spec:
           operator: "Equal"
           value: "paperless"
           effect: "NoSchedule"
+        - key: "dedicated"
+          operator: "Equal"
+          value: "pi"
+          effect: "NoSchedule"
       securityContext:
         runAsUser: 1001
       containers:
@@ -90,6 +94,11 @@ spec:
           operator: "Equal"
           value: "paperless"
           effect: "NoSchedule"
+        - key: "dedicated"
+          operator: "Equal"
+          value: "pi"
+          effect: "NoSchedule"
+
       containers:
         - name: tika
           image: apache/tika:3.4.0.0-full@sha256:33d96e4c936b4bc716e9ca310a2e8d93f609be55571e9f777ae247e85462306f
@@ -127,6 +136,10 @@ spec:
         - key: "dedicated"
           operator: "Equal"
           value: "paperless"
+          effect: "NoSchedule"
+        - key: "dedicated"
+          operator: "Equal"
+          value: "pi"
           effect: "NoSchedule"
       containers:
         - image: ghcr.io/paperless-ngx/paperless-ngx:3.6.3@sha256:51992fd0d2b070a52c55b389025ee13d80991f05828f3c07b360e15d6a58b517
